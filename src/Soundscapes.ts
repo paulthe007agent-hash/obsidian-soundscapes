@@ -138,6 +138,14 @@ const SOUNDSCAPES: Record<string, Soundscape> = {
 		youtubeId: "8gJ716dhStg",
 		type: SOUNDSCAPE_TYPE.STANDARD,
 	},
+	winterlofi: {
+		id: "winterlofi",
+		name: "Winter lofi mix for chill/study",
+		nowPlayingText: "Winter lofi mix for chill/study",
+		isLiveVideo: true,
+		youtubeId: "S-4hwfyK-XQ",
+		type: SOUNDSCAPE_TYPE.STANDARD,
+	},
 	synthwave: {
 		id: "synthwave",
 		name: "Synthwave radio",

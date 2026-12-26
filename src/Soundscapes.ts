@@ -7,7 +7,7 @@ const SOUNDSCAPES: Record<string, Soundscape> = {
 		name: "Lofi beats",
 		nowPlayingText: "Lofi beats",
 		isLiveVideo: true,
-		youtubeId: "jfKfPfyJRdk",
+		youtubeId: "rFZHOHl-L8A",
 		type: SOUNDSCAPE_TYPE.STANDARD,
 	},
 	spa: {
@@ -79,7 +79,7 @@ const SOUNDSCAPES: Record<string, Soundscape> = {
 		name: "Animal Crossing New Horizons",
 		nowPlayingText: "Animal Crossing New Horizons",
 		isLiveVideo: false,
-		youtubeId: "eKEAmOUFYJg",
+		youtubeId: "1wOAhRAqb40",
 		type: SOUNDSCAPE_TYPE.STANDARD,
 	},
 	yakuzabar: {
@@ -95,7 +95,7 @@ const SOUNDSCAPES: Record<string, Soundscape> = {
 		name: "Calm Nintendo music",
 		nowPlayingText: "Calm Nintendo music",
 		isLiveVideo: false,
-		youtubeId: "sA0qrPOMy2Y",
+		youtubeId: "WCy7ShbNcQg",
 		type: SOUNDSCAPE_TYPE.STANDARD,
 	},
 	skycotl: {
@@ -103,7 +103,7 @@ const SOUNDSCAPES: Record<string, Soundscape> = {
 		name: "Sky: Children of the Light",
 		nowPlayingText: "Sky: Children of the Light",
 		isLiveVideo: false,
-		youtubeId: "87etrUp83Yc",
+		youtubeId: "kzeS6I64Fks",
 		type: SOUNDSCAPE_TYPE.STANDARD,
 	},
 	vtmbloodlines: {
@@ -127,7 +127,15 @@ const SOUNDSCAPES: Record<string, Soundscape> = {
 		name: "Peaceful piano radio",
 		nowPlayingText: "Peaceful piano radio",
 		isLiveVideo: true,
-		youtubeId: "TtkFsfOP9QI",
+		youtubeId: "3G3vzexbf64",
+		type: SOUNDSCAPE_TYPE.STANDARD,
+	},
+	bookblanket: {
+		id: "bookblanket",
+		name: "A Book, a Blanket, and the Autumn Breeze",
+		nowPlayingText: "A Book, a Blanket, and the Autumn Breeze",
+		isLiveVideo: true,
+		youtubeId: "8gJ716dhStg",
 		type: SOUNDSCAPE_TYPE.STANDARD,
 	},
 	synthwave: {
